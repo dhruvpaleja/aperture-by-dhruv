@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Aperture tokens from aperture.london (bg hsl(32 37% 73%) ~ #d5bc9e, primary hsl(23 50% 22%) ~ #54321c, JetBrains Mono labels; advent green ~ #2f8f6b), 9 Dec 2026 */
+@theme {
+  --color-ink: #1a120c;
+  --color-bark: #54321c;
+  --color-sand: #d5bc9e;
+  --color-sand-2: #e6d6bf;
+  --color-paper: #f6efe5;
+  --color-moss: #2f8f6b;
+  --color-moss-deep: #1f6b4f;
+  --font-sans: "Archivo", system-ui, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html { -webkit-font-smoothing: antialiased; background: #1a120c; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: var(--color-ink); background: #1a120c; }
+
+.display { font-weight: 700; letter-spacing: -0.03em; line-height: 0.98; }
+.h2 { font-weight: 700; letter-spacing: -0.025em; line-height: 1.05; }
+.mono { font-family: var(--font-mono); }
+.label { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; }
+.tabnum { font-variant-numeric: tabular-nums; }
+
+.grain {
+  background-image: radial-gradient(rgba(26,18,12,.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse at 70% 40%, #000 20%, transparent 75%);
+}
+.phone { box-shadow: 0 0 0 7px #1a120c, 0 0 0 8px rgba(26,18,12,.25), 0 30px 60px -20px rgba(26,18,12,.55); }
+.phone-dark { box-shadow: 0 0 0 7px #000, 0 0 0 8px rgba(255,255,255,.14), 0 30px 60px -20px rgba(0,0,0,.7); }
